@@ -1,0 +1,20 @@
+# MSE-1 Pipeline Dependencies: Financial Document Intelligence & Analysis System
+# Python 3.10+ (Recommended: Python 3.12)
+
+pymupdf>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+pytest>=8.0.0
+
+# Stage 2: Structure-Aware Recursive Chunking & BPE Tokenization
+tiktoken>=0.7.0
+
+# Stage 3: Dense Embeddings & FAISS Vector Indexing
+torch>=2.2.0
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+# Stage 4: BM25 Lexical Retrieval, Hybrid Fusion & Cross-Encoder Reranking
+rank-bm25>=0.2.2
+
+# Stage 10: Streamlit UI
+streamlit>=1.30.0

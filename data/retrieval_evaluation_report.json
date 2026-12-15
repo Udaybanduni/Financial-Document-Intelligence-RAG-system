@@ -1,0 +1,1758 @@
+{
+  "total_queries_evaluated": 9,
+  "top_k_evaluated": 3,
+  "rerank_candidates_n": 10,
+  "query_results": [
+    {
+      "category": "revenue",
+      "query": "Apple iPhone net sales and total products revenue",
+      "dense_only": [
+        {
+          "chunk_id": "apple_2023_p38_c087",
+          "rank": 1,
+          "score": 0.766,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Note 3 - Earnings Per Share",
+          "page": 38,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "Net sales disaggregated by significant products and services for 2023, 2022 and 2021 were as follows (in millions):  202"
+        },
+        {
+          "chunk_id": "apple_2024_p27_c068",
+          "rank": 2,
+          "score": 0.7432,
+          "company": "Apple",
+          "year": 2024,
+          "section": "Management's Discussion and Analysis",
+          "page": 27,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "200,583  (2) %  $  205,489  Mac  29,984  2 %  29,357  (27) %  40,177  iPad  26,694  (6) %  28,300  (3) %  29,292  Wearab"
+        },
+        {
+          "chunk_id": "apple_2025_p27_c071",
+          "rank": 3,
+          "score": 0.7395,
+          "company": "Apple",
+          "year": 2025,
+          "section": "Management's Discussion and Analysis",
+          "page": 27,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "4 %  $  201,183  \u2014 %  $  200,583  Mac  33,708  12 %  29,984  2 %  29,357  iPad  28,023  5 %  26,694  (6) %  28,300  Wear"
+        }
+      ],
+      "bm25_only": [
+        {
+          "chunk_id": "apple_2023_p23_c061",
+          "rank": 1,
+          "score": 24.9302,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 23,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "accounted for more than the entire year-over-year decrease in total net sales, which consisted primarily of lower net sa"
+        },
+        {
+          "chunk_id": "apple_2023_p38_c087",
+          "rank": 2,
+          "score": 22.7772,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Note 3 - Earnings Per Share",
+          "page": 38,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "Net sales disaggregated by significant products and services for 2023, 2022 and 2021 were as follows (in millions):  202"
+        },
+        {
+          "chunk_id": "apple_2024_p5_c008",
+          "rank": 3,
+          "score": 22.6389,
+          "company": "Apple",
+          "year": 2024,
+          "section": "Business",
+          "page": 5,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "revise or update any forward-looking statements for any reason, except as required by law.  Unless otherwise stated, all"
+        }
+      ],
+      "hybrid_rrf": [
+        {
+          "chunk_id": "apple_2023_p38_c087",
+          "rank": 1,
+          "score": 0.016261,
+          "rrf_score": 0.016261,
+          "dense_score": 0.765972,
+          "dense_rank": 1,
+          "bm25_score": 22.777209,
+          "bm25_rank": 2,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Note 3 - Earnings Per Share",
+          "page": 38,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "Net sales disaggregated by significant products and services for 2023, 2022 and 2021 were as follows (in millions):  202"
+        },
+        {
+          "chunk_id": "apple_2025_p40_c095",
+          "rank": 2,
+          "score": 0.015155,
+          "rrf_score": 0.015155,
+          "dense_score": 0.721326,
+          "dense_rank": 5,
+          "bm25_score": 21.48018,
+          "bm25_rank": 7,
+          "company": "Apple",
+          "year": 2025,
+          "section": "Note 3 - Earnings Per Share",
+          "page": 40,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "The following table shows disaggregated net sales, as well as the portion of total net sales that was previously deferre"
+        },
+        {
+          "chunk_id": "apple_2023_p25_c064",
+          "rank": 3,
+          "score": 0.014719,
+          "rrf_score": 0.014719,
+          "dense_score": 0.716757,
+          "dense_rank": 6,
+          "bm25_score": 20.066078,
+          "bm25_rank": 10,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 25,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "$  200,583  (2)%  $  205,489  7 %  $  191,973  Mac  29,357  (27)%  40,177  14 %  35,190  iPad  28,300  (3)%  29,292  (8)"
+        }
+      ],
+      "hybrid_reranked": [
+        {
+          "chunk_id": "apple_2023_p38_c087",
+          "rank": 1,
+          "score": 7.8954,
+          "rerank_score": 7.8954,
+          "original_rank": 1,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Note 3 - Earnings Per Share",
+          "page": 38,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "Net sales disaggregated by significant products and services for 2023, 2022 and 2021 were as follows (in millions):  202"
+        },
+        {
+          "chunk_id": "apple_2025_p40_c095",
+          "rank": 2,
+          "score": 6.0808,
+          "rerank_score": 6.0808,
+          "original_rank": 2,
+          "company": "Apple",
+          "year": 2025,
+          "section": "Note 3 - Earnings Per Share",
+          "page": 40,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "The following table shows disaggregated net sales, as well as the portion of total net sales that was previously deferre"
+        },
+        {
+          "chunk_id": "apple_2023_p25_c064",
+          "rank": 3,
+          "score": 5.1243,
+          "rerank_score": 5.1243,
+          "original_rank": 3,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 25,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "$  200,583  (2)%  $  205,489  7 %  $  191,973  Mac  29,357  (27)%  40,177  14 %  35,190  iPad  28,300  (3)%  29,292  (8)"
+        }
+      ],
+      "dense_bm25_topk_overlap_count": 1,
+      "dense_bm25_jaccard": 0.2
+    },
+    {
+      "category": "operating income",
+      "query": "Alphabet operating income and Google Services operating margin",
+      "dense_only": [
+        {
+          "chunk_id": "alphabet_2025_p41_c110",
+          "rank": 1,
+          "score": 0.7622,
+          "company": "Alphabet",
+          "year": 2024,
+          "section": "Management's Discussion and Analysis",
+          "page": 41,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "The following table presents segment operating income (loss) (in millions).  Year Ended December 31,  2023  2024  Operat"
+        },
+        {
+          "chunk_id": "alphabet_2026_p38_c104",
+          "rank": 2,
+          "score": 0.7608,
+          "company": "Alphabet",
+          "year": 2025,
+          "section": "Management's Discussion and Analysis",
+          "page": 38,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "$  112,390  $  129,039  Alphabet-level activities primarily reflect expenses related to our shared AI research and devel"
+        },
+        {
+          "chunk_id": "alphabet_2025_p90_c219",
+          "rank": 3,
+          "score": 0.699,
+          "company": "Alphabet",
+          "year": 2024,
+          "section": "Financial Statements",
+          "page": 90,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "primarily by monitoring actual results versus the annual plan. Our operating segments are not evaluated using asset info"
+        }
+      ],
+      "bm25_only": [
+        {
+          "chunk_id": "alphabet_2024_p87_c213",
+          "rank": 1,
+          "score": 19.8002,
+          "company": "Alphabet",
+          "year": 2023,
+          "section": "Financial Statements",
+          "page": 87,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "85.  Note 15. Information about Segments and Geographic Areas  We report our segment results as Google Services, Google"
+        },
+        {
+          "chunk_id": "alphabet_2025_p89_c217",
+          "rank": 2,
+          "score": 19.5603,
+          "company": "Alphabet",
+          "year": 2024,
+          "section": "Financial Statements",
+          "page": 89,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "resolutions occur. Although the timing of resolution, settlement, and closure of audits is not certain, we do not believ"
+        },
+        {
+          "chunk_id": "alphabet_2026_p88_c215",
+          "rank": 3,
+          "score": 19.1471,
+          "company": "Alphabet",
+          "year": 2025,
+          "section": "Financial Statements",
+          "page": 88,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "and YouTube. Google Services generates revenues primarily from advertising; fees received for consumer subscription-base"
+        }
+      ],
+      "hybrid_rrf": [
+        {
+          "chunk_id": "alphabet_2024_p87_c213",
+          "rank": 1,
+          "score": 0.015659,
+          "rrf_score": 0.015659,
+          "dense_score": 0.677364,
+          "dense_rank": 7,
+          "bm25_score": 19.800159,
+          "bm25_rank": 1,
+          "company": "Alphabet",
+          "year": 2023,
+          "section": "Financial Statements",
+          "page": 87,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "85.  Note 15. Information about Segments and Geographic Areas  We report our segment results as Google Services, Google"
+        },
+        {
+          "chunk_id": "alphabet_2025_p41_c110",
+          "rank": 2,
+          "score": 0.015443,
+          "rrf_score": 0.015443,
+          "dense_score": 0.762196,
+          "dense_rank": 1,
+          "bm25_score": 17.707033,
+          "bm25_rank": 9,
+          "company": "Alphabet",
+          "year": 2024,
+          "section": "Management's Discussion and Analysis",
+          "page": 41,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "The following table presents segment operating income (loss) (in millions).  Year Ended December 31,  2023  2024  Operat"
+        },
+        {
+          "chunk_id": "alphabet_2025_p89_c217",
+          "rank": 3,
+          "score": 0.008065,
+          "rrf_score": 0.008065,
+          "dense_score": null,
+          "dense_rank": null,
+          "bm25_score": 19.560254,
+          "bm25_rank": 2,
+          "company": "Alphabet",
+          "year": 2024,
+          "section": "Financial Statements",
+          "page": 89,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "resolutions occur. Although the timing of resolution, settlement, and closure of audits is not certain, we do not believ"
+        }
+      ],
+      "hybrid_reranked": [
+        {
+          "chunk_id": "alphabet_2026_p38_c104",
+          "rank": 1,
+          "score": 6.6775,
+          "rerank_score": 6.6775,
+          "original_rank": 4,
+          "company": "Alphabet",
+          "year": 2025,
+          "section": "Management's Discussion and Analysis",
+          "page": 38,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "$  112,390  $  129,039  Alphabet-level activities primarily reflect expenses related to our shared AI research and devel"
+        },
+        {
+          "chunk_id": "alphabet_2025_p41_c110",
+          "rank": 2,
+          "score": 6.192,
+          "rerank_score": 6.192,
+          "original_rank": 2,
+          "company": "Alphabet",
+          "year": 2024,
+          "section": "Management's Discussion and Analysis",
+          "page": 41,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "The following table presents segment operating income (loss) (in millions).  Year Ended December 31,  2023  2024  Operat"
+        },
+        {
+          "chunk_id": "alphabet_2025_p90_c219",
+          "rank": 3,
+          "score": 3.3971,
+          "rerank_score": 3.3971,
+          "original_rank": 5,
+          "company": "Alphabet",
+          "year": 2024,
+          "section": "Financial Statements",
+          "page": 90,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "primarily by monitoring actual results versus the annual plan. Our operating segments are not evaluated using asset info"
+        }
+      ],
+      "dense_bm25_topk_overlap_count": 0,
+      "dense_bm25_jaccard": 0.0
+    },
+    {
+      "category": "cloud/AWS revenue",
+      "query": "Amazon AWS cloud computing segment revenue growth",
+      "dense_only": [
+        {
+          "chunk_id": "amazon_2024_p1_c001",
+          "rank": 1,
+          "score": 0.7331,
+          "company": "Amazon",
+          "year": 2024,
+          "section": "Front Matter",
+          "page": 1,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "A N N U A L R E P O R T 2 0 2 4  Dear Shareholders:  2024 was a strong year for Amazon.  Our total revenue grew 11% year"
+        },
+        {
+          "chunk_id": "amazon_2026_p43_c103",
+          "rank": 2,
+          "score": 0.6976,
+          "company": "Amazon",
+          "year": 2025,
+          "section": "Note 1 - DESCRIPTION OF BUSINESS, ACCOUNTING POLICIES, AND SUPPLEMENTAL DISCLOSURES",
+          "page": 43,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "Year Ended December 31,  2023  2024  2025  Shares used in computation of basic earnings per share  10,304  10,473  10,65"
+        },
+        {
+          "chunk_id": "amazon_2023_p1_c001",
+          "rank": 3,
+          "score": 0.6948,
+          "company": "Amazon",
+          "year": 2023,
+          "section": "Front Matter",
+          "page": 1,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "A N N U A L R E P O R T 2 0 2 3  Dear Shareholders:  Last year at this time, I shared my enthusiasm and optimism for Ama"
+        }
+      ],
+      "bm25_only": [
+        {
+          "chunk_id": "amazon_2023_p8_c022",
+          "rank": 1,
+          "score": 25.8804,
+          "company": "Amazon",
+          "year": 2023,
+          "section": "Front Matter",
+          "page": 8,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "this world-changing AI will be built on top of AWS.  (By the way, don\u2019t underestimate the importance of security in GenA"
+        },
+        {
+          "chunk_id": "microsoft_2025_p38_c088",
+          "rank": 2,
+          "score": 23.9634,
+          "company": "Microsoft",
+          "year": 2025,
+          "section": "Management's Discussion and Analysis",
+          "page": 38,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "applications across ERP, CRM, Power Apps, and Power Automate  Azure and other cloud services revenue growth  Revenue fro"
+        },
+        {
+          "chunk_id": "microsoft_2023_p43_c098",
+          "rank": 3,
+          "score": 23.7323,
+          "company": "Microsoft",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 43,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "and Compliance, Microsoft Viva, and Microsoft 365 Copilot  Office Consumer products and cloud services revenue  growth"
+        }
+      ],
+      "hybrid_rrf": [
+        {
+          "chunk_id": "microsoft_2025_p38_c088",
+          "rank": 1,
+          "score": 0.01564,
+          "rrf_score": 0.01564,
+          "dense_score": 0.682546,
+          "dense_rank": 6,
+          "bm25_score": 23.963379,
+          "bm25_rank": 2,
+          "company": "Microsoft",
+          "year": 2025,
+          "section": "Management's Discussion and Analysis",
+          "page": 38,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "applications across ERP, CRM, Power Apps, and Power Automate  Azure and other cloud services revenue growth  Revenue fro"
+        },
+        {
+          "chunk_id": "amazon_2023_p8_c022",
+          "rank": 2,
+          "score": 0.008197,
+          "rrf_score": 0.008197,
+          "dense_score": null,
+          "dense_rank": null,
+          "bm25_score": 25.880357,
+          "bm25_rank": 1,
+          "company": "Amazon",
+          "year": 2023,
+          "section": "Front Matter",
+          "page": 8,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "this world-changing AI will be built on top of AWS.  (By the way, don\u2019t underestimate the importance of security in GenA"
+        },
+        {
+          "chunk_id": "amazon_2024_p1_c001",
+          "rank": 3,
+          "score": 0.008197,
+          "rrf_score": 0.008197,
+          "dense_score": 0.733115,
+          "dense_rank": 1,
+          "bm25_score": null,
+          "bm25_rank": null,
+          "company": "Amazon",
+          "year": 2024,
+          "section": "Front Matter",
+          "page": 1,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "A N N U A L R E P O R T 2 0 2 4  Dear Shareholders:  2024 was a strong year for Amazon.  Our total revenue grew 11% year"
+        }
+      ],
+      "hybrid_reranked": [
+        {
+          "chunk_id": "amazon_2024_p1_c001",
+          "rank": 1,
+          "score": 5.5952,
+          "rerank_score": 5.5952,
+          "original_rank": 3,
+          "company": "Amazon",
+          "year": 2024,
+          "section": "Front Matter",
+          "page": 1,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "A N N U A L R E P O R T 2 0 2 4  Dear Shareholders:  2024 was a strong year for Amazon.  Our total revenue grew 11% year"
+        },
+        {
+          "chunk_id": "microsoft_2025_p38_c088",
+          "rank": 2,
+          "score": 3.996,
+          "rerank_score": 3.996,
+          "original_rank": 1,
+          "company": "Microsoft",
+          "year": 2025,
+          "section": "Management's Discussion and Analysis",
+          "page": 38,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "applications across ERP, CRM, Power Apps, and Power Automate  Azure and other cloud services revenue growth  Revenue fro"
+        },
+        {
+          "chunk_id": "amazon_2023_p1_c001",
+          "rank": 3,
+          "score": 3.5736,
+          "rerank_score": 3.5736,
+          "original_rank": 5,
+          "company": "Amazon",
+          "year": 2023,
+          "section": "Front Matter",
+          "page": 1,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "A N N U A L R E P O R T 2 0 2 3  Dear Shareholders:  Last year at this time, I shared my enthusiasm and optimism for Ama"
+        }
+      ],
+      "dense_bm25_topk_overlap_count": 0,
+      "dense_bm25_jaccard": 0.0
+    },
+    {
+      "category": "gross margin",
+      "query": "Microsoft Cloud gross margin percentage and Azure profitability",
+      "dense_only": [
+        {
+          "chunk_id": "microsoft_2024_p44_c106",
+          "rank": 1,
+          "score": 0.7992,
+          "company": "Microsoft",
+          "year": 2024,
+          "section": "Management's Discussion and Analysis",
+          "page": 44,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "Gross margin increased $25.0 billion or 17% driven by growth across each of our segments.  \u2022Gross margin percentage incr"
+        },
+        {
+          "chunk_id": "microsoft_2023_p44_c101",
+          "rank": 2,
+          "score": 0.7935,
+          "company": "Microsoft",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 44,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "estimate, offset in part by a decline in More Personal Computing.  \u2022Gross margin percentage increased slightly. Excludin"
+        },
+        {
+          "chunk_id": "microsoft_2025_p41_c092",
+          "rank": 3,
+          "score": 0.7694,
+          "company": "Microsoft",
+          "year": 2025,
+          "section": "Management's Discussion and Analysis",
+          "page": 41,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "\u2022Gross margin increased $8.2 billion or 14% driven by growth in Azure. Gross margin percentage decreased driven by the"
+        }
+      ],
+      "bm25_only": [
+        {
+          "chunk_id": "microsoft_2023_p45_c103",
+          "rank": 1,
+          "score": 37.8406,
+          "company": "Microsoft",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 45,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "Operating income increased $4.5 billion or 15%.  \u2022Gross margin increased $5.8 billion or 12% driven by growth in Office"
+        },
+        {
+          "chunk_id": "microsoft_2025_p40_c091",
+          "rank": 2,
+          "score": 36.9842,
+          "company": "Microsoft",
+          "year": 2025,
+          "section": "Management's Discussion and Analysis",
+          "page": 40,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "\u2022Dynamics products and cloud services revenue increased $996 million or 15% driven by growth in Dynamics 365, offset in"
+        },
+        {
+          "chunk_id": "microsoft_2023_p44_c101",
+          "rank": 3,
+          "score": 35.7619,
+          "company": "Microsoft",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 44,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "estimate, offset in part by a decline in More Personal Computing.  \u2022Gross margin percentage increased slightly. Excludin"
+        }
+      ],
+      "hybrid_rrf": [
+        {
+          "chunk_id": "microsoft_2023_p44_c101",
+          "rank": 1,
+          "score": 0.016001,
+          "rrf_score": 0.016001,
+          "dense_score": 0.79352,
+          "dense_rank": 2,
+          "bm25_score": 35.761854,
+          "bm25_rank": 3,
+          "company": "Microsoft",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 44,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "estimate, offset in part by a decline in More Personal Computing.  \u2022Gross margin percentage increased slightly. Excludin"
+        },
+        {
+          "chunk_id": "microsoft_2023_p45_c103",
+          "rank": 2,
+          "score": 0.015889,
+          "rrf_score": 0.015889,
+          "dense_score": 0.746923,
+          "dense_rank": 5,
+          "bm25_score": 37.840583,
+          "bm25_rank": 1,
+          "company": "Microsoft",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 45,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "Operating income increased $4.5 billion or 15%.  \u2022Gross margin increased $5.8 billion or 12% driven by growth in Office"
+        },
+        {
+          "chunk_id": "microsoft_2024_p44_c106",
+          "rank": 3,
+          "score": 0.015889,
+          "rrf_score": 0.015889,
+          "dense_score": 0.799236,
+          "dense_rank": 1,
+          "bm25_score": 35.310181,
+          "bm25_rank": 5,
+          "company": "Microsoft",
+          "year": 2024,
+          "section": "Management's Discussion and Analysis",
+          "page": 44,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "Gross margin increased $25.0 billion or 17% driven by growth across each of our segments.  \u2022Gross margin percentage incr"
+        }
+      ],
+      "hybrid_reranked": [
+        {
+          "chunk_id": "microsoft_2024_p44_c106",
+          "rank": 1,
+          "score": 6.8386,
+          "rerank_score": 6.8386,
+          "original_rank": 3,
+          "company": "Microsoft",
+          "year": 2024,
+          "section": "Management's Discussion and Analysis",
+          "page": 44,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "Gross margin increased $25.0 billion or 17% driven by growth across each of our segments.  \u2022Gross margin percentage incr"
+        },
+        {
+          "chunk_id": "microsoft_2023_p44_c101",
+          "rank": 2,
+          "score": 6.2454,
+          "rerank_score": 6.2454,
+          "original_rank": 1,
+          "company": "Microsoft",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 44,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "estimate, offset in part by a decline in More Personal Computing.  \u2022Gross margin percentage increased slightly. Excludin"
+        },
+        {
+          "chunk_id": "microsoft_2024_p45_c108",
+          "rank": 3,
+          "score": 5.885,
+          "rerank_score": 5.885,
+          "original_rank": 4,
+          "company": "Microsoft",
+          "year": 2024,
+          "section": "Management's Discussion and Analysis",
+          "page": 45,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "slightly. Excluding the impact of the change in accounting estimate, gross margin percentage increased slightly driven b"
+        }
+      ],
+      "dense_bm25_topk_overlap_count": 1,
+      "dense_bm25_jaccard": 0.2
+    },
+    {
+      "category": "risk factors",
+      "query": "Tesla cybersecurity attacks vehicle manufacturing and battery supply risks",
+      "dense_only": [
+        {
+          "chunk_id": "tesla_2026_p20_c045",
+          "rank": 1,
+          "score": 0.6987,
+          "company": "Tesla",
+          "year": 2025,
+          "section": "Risk Factors",
+          "page": 20,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "necessary technology and components, and the product\u2019s cost-effectiveness, utility and competitive positioning relative"
+        },
+        {
+          "chunk_id": "tesla_2026_p28_c073",
+          "rank": 2,
+          "score": 0.6814,
+          "company": "Tesla",
+          "year": 2025,
+          "section": "Risk Factors",
+          "page": 28,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "may require extensive system and operational changes, be difficult to implement, increase our operating costs, adversely"
+        },
+        {
+          "chunk_id": "tesla_2024_p27_c048",
+          "rank": 3,
+          "score": 0.678,
+          "company": "Tesla",
+          "year": 2024,
+          "section": "Business",
+          "page": 27,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "authorized professionals. If we experience delays in adding servicing capacity or servicing our vehicles efficiently, or"
+        }
+      ],
+      "bm25_only": [
+        {
+          "chunk_id": "tesla_2026_p7_c011",
+          "rank": 1,
+          "score": 26.4702,
+          "company": "Tesla",
+          "year": 2025,
+          "section": "Business",
+          "page": 7,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "functionality that may relieve drivers of many tedious and potentially dangerous aspects of road travel much like the sy"
+        },
+        {
+          "chunk_id": "tesla_2023_p6_c011",
+          "rank": 2,
+          "score": 24.4952,
+          "company": "Tesla",
+          "year": 2023,
+          "section": "Business",
+          "page": 6,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "4  9/16/26, 7:28 PM  tsla-20231231  file:///C:/Users/tanis/.gemini/antigravity-ide/brain/632fb4be-1c2d-4067-a165-def6cac"
+        },
+        {
+          "chunk_id": "tesla_2025_p7_c010",
+          "rank": 3,
+          "score": 24.42,
+          "company": "Tesla",
+          "year": 2024,
+          "section": "Business",
+          "page": 7,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "developers and builders on new homes.  Technology  Automotive  Battery and Powertrain  Our core vehicle technology compe"
+        }
+      ],
+      "hybrid_rrf": [
+        {
+          "chunk_id": "tesla_2023_p7_c012",
+          "rank": 1,
+          "score": 0.014835,
+          "rrf_score": 0.014835,
+          "dense_score": 0.667527,
+          "dense_rank": 10,
+          "bm25_score": 23.879336,
+          "bm25_rank": 5,
+          "company": "Tesla",
+          "year": 2023,
+          "section": "Business",
+          "page": 7,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "Cybertruck and the Tesla Semi.  We maintain extensive testing and R&D capabilities for battery cells, packs and systems,"
+        },
+        {
+          "chunk_id": "tesla_2026_p20_c045",
+          "rank": 2,
+          "score": 0.008197,
+          "rrf_score": 0.008197,
+          "dense_score": 0.698672,
+          "dense_rank": 1,
+          "bm25_score": null,
+          "bm25_rank": null,
+          "company": "Tesla",
+          "year": 2025,
+          "section": "Risk Factors",
+          "page": 20,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "necessary technology and components, and the product\u2019s cost-effectiveness, utility and competitive positioning relative"
+        },
+        {
+          "chunk_id": "tesla_2026_p7_c011",
+          "rank": 3,
+          "score": 0.008197,
+          "rrf_score": 0.008197,
+          "dense_score": null,
+          "dense_rank": null,
+          "bm25_score": 26.470227,
+          "bm25_rank": 1,
+          "company": "Tesla",
+          "year": 2025,
+          "section": "Business",
+          "page": 7,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "functionality that may relieve drivers of many tedious and potentially dangerous aspects of road travel much like the sy"
+        }
+      ],
+      "hybrid_reranked": [
+        {
+          "chunk_id": "tesla_2023_p7_c012",
+          "rank": 1,
+          "score": 0.9863,
+          "rerank_score": 0.9863,
+          "original_rank": 1,
+          "company": "Tesla",
+          "year": 2023,
+          "section": "Business",
+          "page": 7,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "Cybertruck and the Tesla Semi.  We maintain extensive testing and R&D capabilities for battery cells, packs and systems,"
+        },
+        {
+          "chunk_id": "tesla_2024_p49_c095",
+          "rank": 2,
+          "score": 0.8079,
+          "rerank_score": 0.8079,
+          "original_rank": 10,
+          "company": "Tesla",
+          "year": 2024,
+          "section": "Business",
+          "page": 49,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "or users could be subject to cyber-attacks or other security incidents, which could result in data breaches, intellectua"
+        },
+        {
+          "chunk_id": "tesla_2026_p7_c011",
+          "rank": 3,
+          "score": 0.7849,
+          "rerank_score": 0.7849,
+          "original_rank": 3,
+          "company": "Tesla",
+          "year": 2025,
+          "section": "Business",
+          "page": 7,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "functionality that may relieve drivers of many tedious and potentially dangerous aspects of road travel much like the sy"
+        }
+      ],
+      "dense_bm25_topk_overlap_count": 0,
+      "dense_bm25_jaccard": 0.0
+    },
+    {
+      "category": "net interest income",
+      "query": "JPMorgan Chase net interest income and consumer banking loans",
+      "dense_only": [
+        {
+          "chunk_id": "jpmorgan_2026_p67_c176",
+          "rank": 1,
+          "score": 0.7512,
+          "company": "jpMorgan",
+          "year": 2025,
+          "section": "Note 1 - Basis of presentation",
+          "page": 67,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "(c) Included a $1.0 billion contribution of Visa shares to the JPMorgan Chase Foundation recorded in the second quarter"
+        },
+        {
+          "chunk_id": "jpmorgan_2024_p18_c053",
+          "rank": 2,
+          "score": 0.7327,
+          "company": "jpMorgan",
+          "year": 2023,
+          "section": "Risk Factors",
+          "page": 18,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "\u2022 changes in the value of collateral such as residential real estate  and vehicles  \u2022 changes in housing prices  \u2022 the l"
+        },
+        {
+          "chunk_id": "jpmorgan_2025_p75_c192",
+          "rank": 3,
+          "score": 0.7324,
+          "company": "jpMorgan",
+          "year": 2024,
+          "section": "Executive Compensation",
+          "page": 75,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "retained in Payments in CIB. Prior-period amounts have been revised to conform with the current presentation.  (b) Inclu"
+        }
+      ],
+      "bm25_only": [
+        {
+          "chunk_id": "jpmorgan_2024_p19_c057",
+          "rank": 1,
+          "score": 23.88,
+          "company": "jpMorgan",
+          "year": 2023,
+          "section": "Risk Factors",
+          "page": 19,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "net charge-offs due to higher financing costs for clients  \u2022 the loss of deposits, particularly if customers withdraw de"
+        },
+        {
+          "chunk_id": "jpmorgan_2026_p67_c176",
+          "rank": 2,
+          "score": 23.434,
+          "company": "jpMorgan",
+          "year": 2025,
+          "section": "Note 1 - Basis of presentation",
+          "page": 67,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "(c) Included a $1.0 billion contribution of Visa shares to the JPMorgan Chase Foundation recorded in the second quarter"
+        },
+        {
+          "chunk_id": "jpmorgan_2024_p9_c026",
+          "rank": 3,
+          "score": 23.0787,
+          "company": "jpMorgan",
+          "year": 2023,
+          "section": "Business",
+          "page": 9,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "Restrictions on transactions with affiliates. JPMorgan  Chase Bank, N.A. and its subsidiaries are subject to restriction"
+        }
+      ],
+      "hybrid_rrf": [
+        {
+          "chunk_id": "jpmorgan_2026_p67_c176",
+          "rank": 1,
+          "score": 0.016261,
+          "rrf_score": 0.016261,
+          "dense_score": 0.751164,
+          "dense_rank": 1,
+          "bm25_score": 23.434037,
+          "bm25_rank": 2,
+          "company": "jpMorgan",
+          "year": 2025,
+          "section": "Note 1 - Basis of presentation",
+          "page": 67,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "(c) Included a $1.0 billion contribution of Visa shares to the JPMorgan Chase Foundation recorded in the second quarter"
+        },
+        {
+          "chunk_id": "jpmorgan_2024_p18_c053",
+          "rank": 2,
+          "score": 0.015207,
+          "rrf_score": 0.015207,
+          "dense_score": 0.732699,
+          "dense_rank": 2,
+          "bm25_score": 22.089602,
+          "bm25_rank": 10,
+          "company": "jpMorgan",
+          "year": 2023,
+          "section": "Risk Factors",
+          "page": 18,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "\u2022 changes in the value of collateral such as residential real estate  and vehicles  \u2022 changes in housing prices  \u2022 the l"
+        },
+        {
+          "chunk_id": "jpmorgan_2024_p19_c057",
+          "rank": 3,
+          "score": 0.008197,
+          "rrf_score": 0.008197,
+          "dense_score": null,
+          "dense_rank": null,
+          "bm25_score": 23.879989,
+          "bm25_rank": 1,
+          "company": "jpMorgan",
+          "year": 2023,
+          "section": "Risk Factors",
+          "page": 19,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "net charge-offs due to higher financing costs for clients  \u2022 the loss of deposits, particularly if customers withdraw de"
+        }
+      ],
+      "hybrid_reranked": [
+        {
+          "chunk_id": "jpmorgan_2026_p67_c176",
+          "rank": 1,
+          "score": 4.871,
+          "rerank_score": 4.871,
+          "original_rank": 1,
+          "company": "jpMorgan",
+          "year": 2025,
+          "section": "Note 1 - Basis of presentation",
+          "page": 67,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "(c) Included a $1.0 billion contribution of Visa shares to the JPMorgan Chase Foundation recorded in the second quarter"
+        },
+        {
+          "chunk_id": "jpmorgan_2024_p19_c057",
+          "rank": 2,
+          "score": 4.1179,
+          "rerank_score": 4.1179,
+          "original_rank": 3,
+          "company": "jpMorgan",
+          "year": 2023,
+          "section": "Risk Factors",
+          "page": 19,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "net charge-offs due to higher financing costs for clients  \u2022 the loss of deposits, particularly if customers withdraw de"
+        },
+        {
+          "chunk_id": "jpmorgan_2025_p75_c192",
+          "rank": 3,
+          "score": 2.5484,
+          "rerank_score": 2.5484,
+          "original_rank": 5,
+          "company": "jpMorgan",
+          "year": 2024,
+          "section": "Executive Compensation",
+          "page": 75,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "retained in Payments in CIB. Prior-period amounts have been revised to conform with the current presentation.  (b) Inclu"
+        }
+      ],
+      "dense_bm25_topk_overlap_count": 1,
+      "dense_bm25_jaccard": 0.2
+    },
+    {
+      "category": "segment information",
+      "query": "Nvidia Data Center compute and networking segment revenue",
+      "dense_only": [
+        {
+          "chunk_id": "nvidia_2025_p42_c135",
+          "rank": 1,
+          "score": 0.7608,
+          "company": "Nvidia",
+          "year": 2025,
+          "section": "Risk Factors",
+          "page": 42,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "13,517  787  6 %  Total  $  130,497  $  60,922  $  69,575  114 %  Operating Income by Reportable Segments  Year Ended  J"
+        },
+        {
+          "chunk_id": "nvidia_2023_p85_c205",
+          "rank": 2,
+          "score": 0.7466,
+          "company": "Nvidia",
+          "year": 2023,
+          "section": "Note 16 - Employee Retirement Plans",
+          "page": 85,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "The Compute & Networking segment includes our Data Center accelerated computing platform; networking; automotive AI Cock"
+        },
+        {
+          "chunk_id": "nvidia_2026_p77_c215",
+          "rank": 3,
+          "score": 0.7393,
+          "company": "Nvidia",
+          "year": 2026,
+          "section": "Note 14 - Shareholders\u2019 Equity",
+          "page": 77,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "regularly provided segment revenue and segment operating income. Operating results by segment include costs or expenses"
+        }
+      ],
+      "bm25_only": [
+        {
+          "chunk_id": "nvidia_2025_p42_c135",
+          "rank": 1,
+          "score": 35.0222,
+          "company": "Nvidia",
+          "year": 2025,
+          "section": "Risk Factors",
+          "page": 42,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "13,517  787  6 %  Total  $  130,497  $  60,922  $  69,575  114 %  Operating Income by Reportable Segments  Year Ended  J"
+        },
+        {
+          "chunk_id": "nvidia_2026_p41_c129",
+          "rank": 2,
+          "score": 34.0759,
+          "company": "Nvidia",
+          "year": 2026,
+          "section": "Risk Factors",
+          "page": 41,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "51,337  58 %  Compute & Networking revenue \u2013 The year over year increase was driven by the major platform shifts \u2013 accel"
+        },
+        {
+          "chunk_id": "nvidia_2026_p6_c015",
+          "rank": 3,
+          "score": 32.9764,
+          "company": "Nvidia",
+          "year": 2026,
+          "section": "Business",
+          "page": 6,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "AI is expanding the market for our workstation-class GPUs, as more enterprise customers develop and deploy AI applicatio"
+        }
+      ],
+      "hybrid_rrf": [
+        {
+          "chunk_id": "nvidia_2025_p42_c135",
+          "rank": 1,
+          "score": 0.016393,
+          "rrf_score": 0.016393,
+          "dense_score": 0.76081,
+          "dense_rank": 1,
+          "bm25_score": 35.022231,
+          "bm25_rank": 1,
+          "company": "Nvidia",
+          "year": 2025,
+          "section": "Risk Factors",
+          "page": 42,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "13,517  787  6 %  Total  $  130,497  $  60,922  $  69,575  114 %  Operating Income by Reportable Segments  Year Ended  J"
+        },
+        {
+          "chunk_id": "nvidia_2023_p85_c205",
+          "rank": 2,
+          "score": 0.015757,
+          "rrf_score": 0.015757,
+          "dense_score": 0.746625,
+          "dense_rank": 2,
+          "bm25_score": 31.948355,
+          "bm25_rank": 5,
+          "company": "Nvidia",
+          "year": 2023,
+          "section": "Note 16 - Employee Retirement Plans",
+          "page": 85,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "The Compute & Networking segment includes our Data Center accelerated computing platform; networking; automotive AI Cock"
+        },
+        {
+          "chunk_id": "nvidia_2026_p77_c215",
+          "rank": 3,
+          "score": 0.015512,
+          "rrf_score": 0.015512,
+          "dense_score": 0.739277,
+          "dense_rank": 3,
+          "bm25_score": 31.877293,
+          "bm25_rank": 6,
+          "company": "Nvidia",
+          "year": 2026,
+          "section": "Note 14 - Shareholders\u2019 Equity",
+          "page": 77,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "regularly provided segment revenue and segment operating income. Operating results by segment include costs or expenses"
+        }
+      ],
+      "hybrid_reranked": [
+        {
+          "chunk_id": "nvidia_2026_p41_c129",
+          "rank": 1,
+          "score": 7.8852,
+          "rerank_score": 7.8852,
+          "original_rank": 5,
+          "company": "Nvidia",
+          "year": 2026,
+          "section": "Risk Factors",
+          "page": 41,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "51,337  58 %  Compute & Networking revenue \u2013 The year over year increase was driven by the major platform shifts \u2013 accel"
+        },
+        {
+          "chunk_id": "nvidia_2025_p42_c135",
+          "rank": 2,
+          "score": 7.1141,
+          "rerank_score": 7.1141,
+          "original_rank": 1,
+          "company": "Nvidia",
+          "year": 2025,
+          "section": "Risk Factors",
+          "page": 42,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "13,517  787  6 %  Total  $  130,497  $  60,922  $  69,575  114 %  Operating Income by Reportable Segments  Year Ended  J"
+        },
+        {
+          "chunk_id": "nvidia_2026_p79_c218",
+          "rank": 3,
+          "score": 6.6216,
+          "rerank_score": 6.6216,
+          "original_rank": 7,
+          "company": "Nvidia",
+          "year": 2026,
+          "section": "Note 14 - Shareholders\u2019 Equity",
+          "page": 79,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "profile of our revenue. Prior period information has been recast to reflect this change.  (2)  In fiscal year 2026, we e"
+        }
+      ],
+      "dense_bm25_topk_overlap_count": 1,
+      "dense_bm25_jaccard": 0.2
+    },
+    {
+      "category": "financial statement information",
+      "query": "Consolidated Statements of Operations net income and diluted EPS table",
+      "dense_only": [
+        {
+          "chunk_id": "microsoft_2024_p70_c165",
+          "rank": 1,
+          "score": 0.7084,
+          "company": "Microsoft",
+          "year": 2024,
+          "section": "Note 3 - OTHER INCOME (EXPENSE), NET",
+          "page": 70,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "The components of basic and diluted EPS were as follows:  (In millions, except per share amounts)  Year Ended June 30,"
+        },
+        {
+          "chunk_id": "tesla_2025_p65_c155",
+          "rank": 2,
+          "score": 0.7079,
+          "company": "Tesla",
+          "year": 2024,
+          "section": "Note 1 - Overview",
+          "page": 65,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "60  The following table presents the reconciliation of basic to diluted weighted average shares used in computing net in"
+        },
+        {
+          "chunk_id": "tesla_2024_p93_c176",
+          "rank": 3,
+          "score": 0.7058,
+          "company": "Tesla",
+          "year": 2024,
+          "section": "Note 1 - Overview",
+          "page": 93,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "3,130  Add:  Stock-based awards  292  298  310  Convertible senior notes  1  2  3  Warrants  8  11  32  Weighted average"
+        }
+      ],
+      "bm25_only": [
+        {
+          "chunk_id": "jpmorgan_2025_p297_c725",
+          "rank": 1,
+          "score": 26.131,
+          "company": "jpMorgan",
+          "year": 2024,
+          "section": "Note 23 - Earnings per share",
+          "page": 297,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "Note 23 \u2013 Earnings per share  Basic earnings per share (\u201cEPS\u201d) is calculated using the two-class  method. Under the two-"
+        },
+        {
+          "chunk_id": "jpmorgan_2026_p289_c720",
+          "rank": 2,
+          "score": 26.131,
+          "company": "jpMorgan",
+          "year": 2025,
+          "section": "Note 23 - Earnings per share",
+          "page": 289,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "Note 23 \u2013 Earnings per share  Basic earnings per share (\u201cEPS\u201d) is calculated using the two-class method. Under the two-c"
+        },
+        {
+          "chunk_id": "jpmorgan_2024_p286_c744",
+          "rank": 3,
+          "score": 26.1058,
+          "company": "jpMorgan",
+          "year": 2023,
+          "section": "Note 23 - Earnings per share",
+          "page": 286,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "Note 23 \u2013 Earnings per share  Basic earnings per share (\u201cEPS\u201d) is calculated using the two-class  method. Under the two-"
+        }
+      ],
+      "hybrid_rrf": [
+        {
+          "chunk_id": "meta_2024_p108_c277",
+          "rank": 1,
+          "score": 0.015059,
+          "rrf_score": 0.015059,
+          "dense_score": 0.694619,
+          "dense_rank": 9,
+          "bm25_score": 24.808165,
+          "bm25_rank": 4,
+          "company": "Meta",
+          "year": 2023,
+          "section": "Financial Statements",
+          "page": 108,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "We compute earnings per share (EPS) of Class A and Class B common stock using the two-class method. As the liquidation a"
+        },
+        {
+          "chunk_id": "microsoft_2025_p63_c135",
+          "rank": 2,
+          "score": 0.014835,
+          "rrf_score": 0.014835,
+          "dense_score": 0.691895,
+          "dense_rank": 10,
+          "bm25_score": 24.077402,
+          "bm25_rank": 5,
+          "company": "Microsoft",
+          "year": 2025,
+          "section": "Note 2 - EARNINGS PER SHARE",
+          "page": 63,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "62  Income Statement \u2013 Disaggregation of Income Statement Expenses  In November 2024, the FASB issued a new standard to"
+        },
+        {
+          "chunk_id": "jpmorgan_2025_p297_c725",
+          "rank": 3,
+          "score": 0.008197,
+          "rrf_score": 0.008197,
+          "dense_score": null,
+          "dense_rank": null,
+          "bm25_score": 26.131043,
+          "bm25_rank": 1,
+          "company": "jpMorgan",
+          "year": 2024,
+          "section": "Note 23 - Earnings per share",
+          "page": 297,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "Note 23 \u2013 Earnings per share  Basic earnings per share (\u201cEPS\u201d) is calculated using the two-class  method. Under the two-"
+        }
+      ],
+      "hybrid_reranked": [
+        {
+          "chunk_id": "microsoft_2025_p63_c135",
+          "rank": 1,
+          "score": 3.058,
+          "rerank_score": 3.058,
+          "original_rank": 2,
+          "company": "Microsoft",
+          "year": 2025,
+          "section": "Note 2 - EARNINGS PER SHARE",
+          "page": 63,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "62  Income Statement \u2013 Disaggregation of Income Statement Expenses  In November 2024, the FASB issued a new standard to"
+        },
+        {
+          "chunk_id": "cocacola_2024_p105_c219",
+          "rank": 2,
+          "score": 2.9085,
+          "rerank_score": 2.9085,
+          "original_rank": 10,
+          "company": "CocaCola",
+          "year": 2024,
+          "section": "Financial Statements",
+          "page": 105,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "105/210  THE COCA-COLA COMPANY AND SUBSIDIARIES  CONSOLIDATED STATEMENTS OF INCOME  (In millions except per share data)"
+        },
+        {
+          "chunk_id": "microsoft_2024_p70_c165",
+          "rank": 3,
+          "score": 2.7884,
+          "rerank_score": 2.7884,
+          "original_rank": 4,
+          "company": "Microsoft",
+          "year": 2024,
+          "section": "Note 3 - OTHER INCOME (EXPENSE), NET",
+          "page": 70,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "The components of basic and diluted EPS were as follows:  (In millions, except per share amounts)  Year Ended June 30,"
+        }
+      ],
+      "dense_bm25_topk_overlap_count": 0,
+      "dense_bm25_jaccard": 0.0
+    },
+    {
+      "category": "specific financial terminology/numbers",
+      "query": "$383,285 million net sales products services",
+      "dense_only": [
+        {
+          "chunk_id": "apple_2023_p25_c065",
+          "rank": 1,
+          "score": 0.6837,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 25,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "Accessories.  Services  Services net sales increased 9% or $7.1 billion during 2023 compared to 2022 due to higher net s"
+        },
+        {
+          "chunk_id": "apple_2023_p38_c087",
+          "rank": 2,
+          "score": 0.6371,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Note 3 - Earnings Per Share",
+          "page": 38,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "Net sales disaggregated by significant products and services for 2023, 2022 and 2021 were as follows (in millions):  202"
+        },
+        {
+          "chunk_id": "apple_2023_p31_c074",
+          "rank": 3,
+          "score": 0.6318,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Financial Statements",
+          "page": 31,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "Net sales:  Products  $  298,085  $  316,199  $  297,392  Services  85,200  78,129  68,425  Total net sales  383,285  39"
+        }
+      ],
+      "bm25_only": [
+        {
+          "chunk_id": "apple_2023_p24_c063",
+          "rank": 1,
+          "score": 17.2549,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 24,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "more than the entire year-over-year decrease in Europe net sales, which consisted primarily of lower net sales of Mac an"
+        },
+        {
+          "chunk_id": "apple_2024_p39_c094",
+          "rank": 2,
+          "score": 16.9905,
+          "company": "Apple",
+          "year": 2024,
+          "section": "Note 2 - Revenue",
+          "page": 39,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "recognizes revenue based on the gross amount billed to customers. The Company considers multiple factors when determinin"
+        },
+        {
+          "chunk_id": "apple_2025_p27_c071",
+          "rank": 3,
+          "score": 16.9017,
+          "company": "Apple",
+          "year": 2025,
+          "section": "Management's Discussion and Analysis",
+          "page": 27,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "4 %  $  201,183  \u2014 %  $  200,583  Mac  33,708  12 %  29,984  2 %  29,357  iPad  28,023  5 %  26,694  (6) %  28,300  Wear"
+        }
+      ],
+      "hybrid_rrf": [
+        {
+          "chunk_id": "apple_2023_p38_c087",
+          "rank": 1,
+          "score": 0.015757,
+          "rrf_score": 0.015757,
+          "dense_score": 0.637123,
+          "dense_rank": 2,
+          "bm25_score": 16.693917,
+          "bm25_rank": 5,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Note 3 - Earnings Per Share",
+          "page": 38,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "Net sales disaggregated by significant products and services for 2023, 2022 and 2021 were as follows (in millions):  202"
+        },
+        {
+          "chunk_id": "apple_2023_p24_c063",
+          "rank": 2,
+          "score": 0.008197,
+          "rrf_score": 0.008197,
+          "dense_score": null,
+          "dense_rank": null,
+          "bm25_score": 17.254856,
+          "bm25_rank": 1,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 24,
+          "retrieved_by": [
+            "bm25"
+          ],
+          "preview": "more than the entire year-over-year decrease in Europe net sales, which consisted primarily of lower net sales of Mac an"
+        },
+        {
+          "chunk_id": "apple_2023_p25_c065",
+          "rank": 3,
+          "score": 0.008197,
+          "rrf_score": 0.008197,
+          "dense_score": 0.683678,
+          "dense_rank": 1,
+          "bm25_score": null,
+          "bm25_rank": null,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Management's Discussion and Analysis",
+          "page": 25,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "Accessories.  Services  Services net sales increased 9% or $7.1 billion during 2023 compared to 2022 due to higher net s"
+        }
+      ],
+      "hybrid_reranked": [
+        {
+          "chunk_id": "apple_2023_p31_c074",
+          "rank": 1,
+          "score": 6.1646,
+          "rerank_score": 6.1646,
+          "original_rank": 5,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Financial Statements",
+          "page": 31,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "Net sales:  Products  $  298,085  $  316,199  $  297,392  Services  85,200  78,129  68,425  Total net sales  383,285  39"
+        },
+        {
+          "chunk_id": "apple_2024_p33_c080",
+          "rank": 2,
+          "score": 6.1449,
+          "rerank_score": 6.1449,
+          "original_rank": 8,
+          "company": "Apple",
+          "year": 2024,
+          "section": "Financial Statements",
+          "page": 33,
+          "retrieved_by": [
+            "dense"
+          ],
+          "preview": "2023  September 24,  2022  Net sales:  Products  $  294,866  $  298,085  $  316,199  Services  96,169  85,200  78,129  T"
+        },
+        {
+          "chunk_id": "apple_2023_p38_c087",
+          "rank": 3,
+          "score": 6.1001,
+          "rerank_score": 6.1001,
+          "original_rank": 1,
+          "company": "Apple",
+          "year": 2023,
+          "section": "Note 3 - Earnings Per Share",
+          "page": 38,
+          "retrieved_by": [
+            "dense",
+            "bm25"
+          ],
+          "preview": "Net sales disaggregated by significant products and services for 2023, 2022 and 2021 were as follows (in millions):  202"
+        }
+      ],
+      "dense_bm25_topk_overlap_count": 0,
+      "dense_bm25_jaccard": 0.0
+    }
+  ]
+}

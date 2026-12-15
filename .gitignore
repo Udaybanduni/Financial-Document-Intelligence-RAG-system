@@ -1,0 +1,27 @@
+# Environments & Secrets
+.venv/
+venv/
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python & Test Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Vector Stores & User Uploads
+vector_store/
+data/vector_store*/
+data/user_uploads/
+
+# Large Raw, Processed & Chunked Datasets
+data/raw/
+data/chunks/
+data/processed/
+
+# Scratch Scripts
+scratch/

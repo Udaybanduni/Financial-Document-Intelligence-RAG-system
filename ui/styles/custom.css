@@ -1,0 +1,681 @@
+/* ==========================================================================
+   FINANCIAL DOCUMENT INTELLIGENCE SYSTEM — INSTITUTIONAL THEME (STAGE 10)
+   Clean, Modern Enterprise Financial Terminal UI
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+    --bg-primary: #0F172A;
+    --bg-secondary: #111827;
+    --bg-card: #182235;
+    --bg-card-elevated: #1E293B;
+    --bg-input: #131E30;
+    --border-color: #334155;
+    --border-subtle: rgba(51, 65, 85, 0.5);
+    --border-accent: rgba(56, 189, 248, 0.4);
+    --primary-accent: #38BDF8;
+    --primary-accent-hover: #0EA5E9;
+    --secondary-accent: #818CF8;
+    --positive: #22C55E;
+    --positive-bg: rgba(34, 197, 94, 0.12);
+    --warning: #F59E0B;
+    --warning-bg: rgba(245, 158, 11, 0.12);
+    --negative: #EF4444;
+    --negative-bg: rgba(239, 68, 68, 0.12);
+    --text-primary: #F8FAFC;
+    --text-secondary: #CBD5E1;
+    --text-muted: #94A3B8;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* Global Container & Typography */
+html, body, [class*="st-"] {
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+}
+
+.stApp {
+    background-color: var(--bg-primary);
+}
+
+.block-container {
+    padding-top: 1.2rem;
+    padding-bottom: 2.5rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    max-width: 1440px;
+}
+
+/* --------------------------------------------------------------------------
+   GLOBAL APPLICATION SHELL
+   -------------------------------------------------------------------------- */
+.app-top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 0.55rem 1.2rem;
+    margin-bottom: 1.2rem;
+    font-size: 0.82rem;
+}
+
+.app-top-bar-brand {
+    font-weight: 700;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    letter-spacing: -0.01em;
+}
+
+.app-top-bar-meta {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    color: var(--text-muted);
+}
+
+.live-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--positive);
+    font-weight: 600;
+    font-size: 0.76rem;
+}
+
+.pulse-dot {
+    width: 7px;
+    height: 7px;
+    background-color: var(--positive);
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(34, 197, 94, 0.8);
+    display: inline-block;
+}
+
+/* --------------------------------------------------------------------------
+   PAGE HEADER
+   -------------------------------------------------------------------------- */
+.page-header-container {
+    margin-bottom: 1.4rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.page-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--primary-accent);
+    margin-bottom: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.page-title {
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 0.3rem 0;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.page-subtitle {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* --------------------------------------------------------------------------
+   SIDEBAR STYLING
+   -------------------------------------------------------------------------- */
+[data-testid="stSidebar"] {
+    background-color: var(--bg-secondary) !important;
+    border-right: 1px solid var(--border-color) !important;
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    padding-top: 1.2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.sidebar-header-box {
+    padding: 0.4rem 0.2rem 1rem 0.2rem;
+    border-bottom: 1px solid var(--border-subtle);
+    margin-bottom: 1rem;
+}
+
+.sidebar-logo-title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0;
+}
+
+.sidebar-logo-subtitle {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    margin: 0.2rem 0 0 0;
+    letter-spacing: 0.02em;
+}
+
+.sidebar-section-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748B;
+    margin: 0.8rem 0 0.4rem 0.2rem;
+}
+
+/* Radio button navigation refinement */
+[data-testid="stSidebar"] .stRadio > div {
+    gap: 0.25rem;
+}
+
+[data-testid="stSidebar"] .stRadio > div > label {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 0.5rem 0.75rem;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.15s ease-in-out;
+    cursor: pointer;
+}
+
+[data-testid="stSidebar"] .stRadio > div > label:hover {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+}
+
+[data-testid="stSidebar"] .stRadio > div > label[data-checked="true"],
+[data-testid="stSidebar"] .stRadio > div > label:has(input:checked) {
+    background-color: rgba(56, 189, 248, 0.08) !important;
+    border-left: 3px solid var(--primary-accent) !important;
+    color: var(--primary-accent) !important;
+    font-weight: 600;
+}
+
+.sidebar-corpus-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    padding: 0.8rem 0.9rem;
+    margin: 0.8rem 0;
+    font-size: 0.78rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+}
+
+.sidebar-corpus-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.15rem 0;
+}
+
+.sidebar-status-box {
+    background: rgba(34, 197, 94, 0.08);
+    border: 1px solid rgba(34, 197, 94, 0.25);
+    border-radius: 8px;
+    padding: 0.65rem 0.85rem;
+    margin-top: 1rem;
+}
+
+/* --------------------------------------------------------------------------
+   KPI & METRIC CARDS
+   -------------------------------------------------------------------------- */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.kpi-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 1.15rem 1.3rem;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kpi-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--primary-accent) 0%, transparent 80%);
+    opacity: 0.6;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-accent);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.kpi-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.4rem;
+}
+
+.kpi-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+}
+
+.kpi-icon {
+    font-size: 1.15rem;
+    opacity: 0.85;
+}
+
+.kpi-value {
+    font-family: var(--font-mono);
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.2;
+    margin-bottom: 0.2rem;
+}
+
+.kpi-subtext {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+/* Large Featured KPI (e.g. Analysis & Comparison Results) */
+.featured-kpi-card {
+    background: linear-gradient(135deg, #182235 0%, #1E293B 100%);
+    border: 1px solid var(--border-accent);
+    border-radius: 12px;
+    padding: 1.6rem 2rem;
+    text-align: center;
+    margin: 1rem 0 1.5rem 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.featured-kpi-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.featured-kpi-value {
+    font-family: var(--font-mono);
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.featured-kpi-detail {
+    font-size: 0.9rem;
+    color: var(--primary-accent);
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   CONTENT SECTIONS & CONTAINERS
+   -------------------------------------------------------------------------- */
+.panel-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 1.3rem 1.5rem;
+    margin-bottom: 1.3rem;
+}
+
+.panel-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.panel-card-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.panel-card-subtitle {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 0.2rem;
+}
+
+/* System Capabilities Grid */
+.capability-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 0.9rem;
+    margin-bottom: 1.4rem;
+}
+
+.capability-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem 1.15rem;
+    transition: border-color 0.15s ease;
+}
+
+.capability-card:hover {
+    border-color: var(--primary-accent);
+}
+
+.capability-card-title {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.3rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.capability-card-text {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+    margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   BADGES & PILLS
+   -------------------------------------------------------------------------- */
+.badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.22rem 0.65rem;
+    border-radius: 9999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.badge-cyan {
+    background: rgba(56, 189, 248, 0.12);
+    color: #38BDF8;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.badge-indigo {
+    background: rgba(129, 140, 248, 0.12);
+    color: #818CF8;
+    border: 1px solid rgba(129, 140, 248, 0.35);
+}
+
+.badge-green {
+    background: var(--positive-bg);
+    color: var(--positive);
+    border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.badge-amber {
+    background: var(--warning-bg);
+    color: var(--warning);
+    border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.badge-red {
+    background: var(--negative-bg);
+    color: var(--negative);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.badge-neutral {
+    background: rgba(148, 163, 184, 0.12);
+    color: #94A3B8;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+/* --------------------------------------------------------------------------
+   FORM CONTROLS & BUTTONS
+   -------------------------------------------------------------------------- */
+.stButton > button {
+    background: linear-gradient(180deg, #38BDF8 0%, #0284C7 100%) !important;
+    color: #0F172A !important;
+    font-weight: 700 !important;
+    font-size: 0.88rem !important;
+    border: none !important;
+    border-radius: 7px !important;
+    padding: 0.55rem 1.4rem !important;
+    transition: all 0.15s ease-in-out !important;
+    box-shadow: 0 2px 8px rgba(56, 189, 248, 0.25) !important;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(180deg, #7DD3FC 0%, #0284C7 100%) !important;
+    box-shadow: 0 4px 14px rgba(56, 189, 248, 0.4) !important;
+    transform: translateY(-1px) !important;
+}
+
+.stButton > button:active {
+    transform: translateY(0px) !important;
+}
+
+/* Secondary outline button style */
+.secondary-btn button {
+    background: transparent !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-secondary) !important;
+    box-shadow: none !important;
+}
+
+.secondary-btn button:hover {
+    background: var(--bg-card-elevated) !important;
+    color: #FFFFFF !important;
+    border-color: var(--primary-accent) !important;
+}
+
+/* Example Query Chips */
+.query-chip-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.7rem 0 1rem 0;
+}
+
+.query-chip {
+    background: var(--bg-card-elevated);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 0.35rem 0.75rem;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.query-chip:hover {
+    background: rgba(56, 189, 248, 0.1);
+    border-color: var(--primary-accent);
+    color: var(--primary-accent);
+}
+
+/* --------------------------------------------------------------------------
+   STATUS & EMPTY STATES
+   -------------------------------------------------------------------------- */
+.empty-state-box {
+    background: var(--bg-card);
+    border: 1px dashed var(--border-color);
+    border-radius: 10px;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    margin: 1.2rem 0;
+}
+
+.empty-state-icon {
+    font-size: 2rem;
+    margin-bottom: 0.6rem;
+    opacity: 0.7;
+}
+
+.empty-state-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.3rem;
+}
+
+.empty-state-text {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.status-card {
+    border-radius: 8px;
+    padding: 0.9rem 1.15rem;
+    margin: 1rem 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+}
+
+.status-card-success {
+    background: var(--positive-bg);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    color: #86EFAC;
+}
+
+.status-card-warning {
+    background: var(--warning-bg);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    color: #FDE047;
+}
+
+.status-card-error {
+    background: var(--negative-bg);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #FCA5A5;
+}
+
+/* --------------------------------------------------------------------------
+   EVIDENCE & AUDIT CARDS
+   -------------------------------------------------------------------------- */
+.audit-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.1rem 1.3rem;
+    margin-bottom: 0.9rem;
+    transition: border-color 0.15s ease;
+}
+
+.audit-card:hover {
+    border-color: var(--border-accent);
+}
+
+.audit-card-meta {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    margin-bottom: 0.6rem;
+}
+
+.audit-card-meta span strong {
+    color: var(--text-secondary);
+}
+
+.audit-evidence-quote {
+    background: var(--bg-secondary);
+    border-left: 3px solid var(--primary-accent);
+    padding: 0.7rem 0.9rem;
+    font-size: 0.82rem;
+    font-style: italic;
+    color: var(--text-secondary);
+    border-radius: 0 6px 6px 0;
+    margin: 0.5rem 0;
+    line-height: 1.5;
+}
+
+.audit-code-snippet {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    background: #0B1120;
+    padding: 0.4rem 0.7rem;
+    border-radius: 5px;
+    color: #38BDF8;
+    border: 1px solid #1E293B;
+}
+
+/* --------------------------------------------------------------------------
+   STREAMLIT CORE WIDGET OVERRIDES
+   -------------------------------------------------------------------------- */
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border-color) !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+.stTextInput > div > div > input,
+.stSelectbox > div > div,
+.stMultiSelect > div > div {
+    background-color: var(--bg-input) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+    border-radius: 6px !important;
+}
+
+.stTextInput > div > div > input:focus,
+.stSelectbox > div > div:focus-within {
+    border-color: var(--primary-accent) !important;
+    box-shadow: 0 0 0 1px var(--primary-accent) !important;
+}
+
+/* Expanders */
+[data-testid="stExpander"] {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 8px !important;
+    margin-bottom: 0.6rem !important;
+}
+
+[data-testid="stExpander"] summary {
+    font-weight: 600 !important;
+    font-size: 0.88rem !important;
+    color: var(--text-primary) !important;
+}
