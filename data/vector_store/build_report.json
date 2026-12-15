@@ -1,0 +1,23 @@
+{
+  "embedding_model": "BAAI/bge-base-en-v1.5",
+  "embedding_dimension": 768,
+  "total_chunks_embedded": 13390,
+  "total_vectors": 13390,
+  "batch_size": 64,
+  "device_used": "cpu",
+  "embedding_generation_time_seconds": 6230.44,
+  "throughput_chunks_per_second": 2.15,
+  "faiss_index_type": "IndexFlatIP",
+  "similarity_metric": "cosine",
+  "max_input_tokens_observed": 496,
+  "truncation_count": 0,
+  "truncation_percentage": 0.0,
+  "storage": {
+    "index_faiss_mb": 39.23,
+    "metadata_jsonl_mb": 28.48,
+    "output_directory": "data/vector_store"
+  },
+  "metadata_records_count": 13390,
+  "vector_to_metadata_consistency": true,
+  "validation_passed": true
+}

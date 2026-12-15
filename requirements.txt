@@ -16,5 +16,9 @@ faiss-cpu>=1.8.0
 # Stage 4: BM25 Lexical Retrieval, Hybrid Fusion & Cross-Encoder Reranking
 rank-bm25>=0.2.2
 
+# Preprocessing & LLM Client HTTP Support
+wordfreq>=3.0.0
+requests>=2.31.0
+
 # Stage 10: Streamlit UI
 streamlit>=1.30.0

@@ -3,6 +3,7 @@
 venv/
 .env
 .env.*
+!.env.example
 .streamlit/secrets.toml
 *.pem
 *.key
@@ -14,13 +15,15 @@ __pycache__/
 .pytest_cache/
 
 # Vector Stores & User Uploads
-vector_store/
-data/vector_store*/
+/vector_store/
+data/vector_store_backup*/
 data/user_uploads/
 
 # Large Raw, Processed & Chunked Datasets
 data/raw/
-data/chunks/
+data/chunks/*
+!data/chunks/all_chunks.jsonl
+!data/chunks/chunk_statistics.json
 data/processed/
 
 # Scratch Scripts

@@ -98,6 +98,20 @@ class HeuristicExtractorClient(BaseLLMClient):
         return f"{preview} [Evidence {ev_num}]"
 
 
+def _get_config_value(key: str) -> str:
+    """Read a configuration value from environment variables or Streamlit secrets."""
+    val = os.getenv(key)
+    if val:
+        return val
+    try:
+        import streamlit as st
+        if key in st.secrets:
+            return str(st.secrets[key])
+    except Exception:
+        pass
+    return ""
+
+
 class OpenAICompatibleLLMClient(BaseLLMClient):
     """
     Connects to any OpenAI-compatible API endpoint (Groq, Ollama, OpenAI, vLLM).
@@ -109,8 +123,8 @@ class OpenAICompatibleLLMClient(BaseLLMClient):
         base_url: Optional[str] = None,
         model_name: str = "llama-3.1-70b-versatile"
     ):
-        self.api_key = api_key or os.getenv("OPENAI_API_KEY") or os.getenv("GROQ_API_KEY") or ""
-        self.base_url = base_url or os.getenv("OPENAI_BASE_URL") or "https://api.groq.com/openai/v1"
+        self.api_key = api_key or _get_config_value("OPENAI_API_KEY") or _get_config_value("GROQ_API_KEY") or ""
+        self.base_url = base_url or _get_config_value("OPENAI_BASE_URL") or "https://api.groq.com/openai/v1"
         self.model_name = model_name
 
     def generate(self, system_prompt: str, user_prompt: str, temperature: float = 0.0) -> str:

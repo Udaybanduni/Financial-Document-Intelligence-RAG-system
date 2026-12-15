@@ -243,7 +243,12 @@ class UploadService:
 
     @classmethod
     def get_instance(cls) -> "UploadService":
-        """Singleton accessor."""
+        """Singleton accessor, cached via st.cache_resource in Streamlit."""
+        if _streamlit_cached_upload_service is not None:
+            try:
+                return _streamlit_cached_upload_service()
+            except Exception:
+                pass
         if cls._instance is None:
             cls._instance = cls()
         return cls._instance
@@ -525,3 +530,19 @@ class UploadService:
                 shutil.rmtree(session_dir)
             except Exception as e:
                 logger.warning(f"Could not remove session upload directory {session_dir}: {e}")
+
+
+def _load_upload_service() -> UploadService:
+    return UploadService()
+
+
+try:
+    import streamlit as _st
+    if hasattr(_st, "cache_resource"):
+        _streamlit_cached_upload_service = _st.cache_resource(
+            show_spinner="Initializing Document Upload Service & Neural Models..."
+        )(_load_upload_service)
+    else:
+        _streamlit_cached_upload_service = None
+except Exception:
+    _streamlit_cached_upload_service = None

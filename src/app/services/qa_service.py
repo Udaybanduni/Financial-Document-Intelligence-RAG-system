@@ -19,6 +19,30 @@ logger = logging.getLogger(__name__)
 _global_engine_instance: Optional[FinancialQAEngine] = None
 
 
+def _load_qa_engine(
+    vector_store_dir: str,
+    corpus_path: str,
+    reranker_model: str
+) -> FinancialQAEngine:
+    return FinancialQAEngine.load(
+        vector_store_dir=vector_store_dir,
+        corpus_path=corpus_path,
+        reranker_model=reranker_model
+    )
+
+
+try:
+    import streamlit as _st
+    if hasattr(_st, "cache_resource"):
+        _streamlit_cached_qa_engine = _st.cache_resource(
+            show_spinner="Initializing Financial QA Engine & Neural Models..."
+        )(_load_qa_engine)
+    else:
+        _streamlit_cached_qa_engine = None
+except Exception:
+    _streamlit_cached_qa_engine = None
+
+
 def get_cached_qa_engine(
     vector_store_dir: str = "data/vector_store",
     corpus_path: str = "data/chunks/all_chunks.jsonl",
@@ -30,24 +54,18 @@ def get_cached_qa_engine(
     """
     global _global_engine_instance
 
-    # Check if Streamlit is available and running
-    try:
-        import streamlit as st
-        # If in Streamlit runtime, use @st.cache_resource
-        if hasattr(st, "cache_resource"):
-            @st.cache_resource(show_spinner="Initializing Financial QA Engine & Neural Models...")
-            def _streamlit_cached_engine():
-                return FinancialQAEngine.load(
-                    vector_store_dir=vector_store_dir,
-                    corpus_path=corpus_path,
-                    reranker_model=reranker_model
-                )
-            return _streamlit_cached_engine()
-    except Exception:
-        pass
+    if _streamlit_cached_qa_engine is not None:
+        try:
+            return _streamlit_cached_qa_engine(
+                vector_store_dir=vector_store_dir,
+                corpus_path=corpus_path,
+                reranker_model=reranker_model
+            )
+        except Exception:
+            pass
 
     if _global_engine_instance is None:
-        _global_engine_instance = FinancialQAEngine.load(
+        _global_engine_instance = _load_qa_engine(
             vector_store_dir=vector_store_dir,
             corpus_path=corpus_path,
             reranker_model=reranker_model

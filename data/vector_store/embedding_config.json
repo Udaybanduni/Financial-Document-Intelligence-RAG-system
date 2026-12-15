@@ -1,0 +1,13 @@
+{
+  "model_name": "BAAI/bge-base-en-v1.5",
+  "embedding_dimension": 768,
+  "batch_size": 64,
+  "normalize_embeddings": true,
+  "similarity_metric": "cosine",
+  "faiss_index_type": "IndexFlatIP",
+  "device": "auto",
+  "query_instruction": "Represent this sentence for searching relevant passages: ",
+  "input_chunk_file": "data/chunks/all_chunks.jsonl",
+  "output_dir": "data/vector_store",
+  "default_top_k": 5
+}
